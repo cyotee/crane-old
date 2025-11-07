@@ -51,6 +51,6 @@
         "lru-cache": "^10.2.0",
         "openai": "^4.89.0",
         "ora": "^8.2.0",
-        "task-master-ai": "^0.13.2"
+        "task-master-ai": "^0.31.2"
     }
 }
